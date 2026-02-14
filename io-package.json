@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "welcome",
-    "version": "1.1.1",
+    "version": "1.1.2",
     "titleLang": {
       "en": "NexoWatt Welcome page",
       "de": "NexoWatt Willkommensseite",
@@ -106,6 +106,19 @@
         "pl": "Adddition link",
         "uk": "Додати користувацькі посилання",
         "zh-cn": "增加习俗联系"
+      },
+      "1.1.2": {
+        "en": "NexoWatt branding and bundled lightweight public UI for Git installs",
+        "de": "NexoWatt Branding und schlanke public UI (funktioniert auch bei Git-Installation)",
+        "ru": "Брендинг NexoWatt и встроенный легкий public UI для установки из Git",
+        "pt": "Branding NexoWatt e UI public leve embutida para instalação via Git",
+        "nl": "NexoWatt-branding en ingebouwde lichte public UI voor Git-installatie",
+        "fr": "Branding NexoWatt et UI public légère intégrée pour installation via Git",
+        "it": "Branding NexoWatt e UI public leggera integrata per installazione da Git",
+        "es": "Branding NexoWatt y UI public ligera incluida para instalación desde Git",
+        "pl": "Branding NexoWatt i wbudowane lekkie public UI dla instalacji z Git",
+        "uk": "Брендинг NexoWatt та вбудований легкий public UI для встановлення з Git",
+        "zh-cn": "NexoWatt 品牌化并内置轻量 public UI（支持 Git 安装）"
       }
     },
     "desc": {
