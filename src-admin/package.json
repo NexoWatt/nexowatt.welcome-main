@@ -1,0 +1,43 @@
+{
+    "name": "iobroker-admin-component-welcome",
+    "private": true,
+    "version": "1.1.1",
+    "scripts": {
+        "start": "vite --port 4173",
+        "lint": "eslint -c eslint.config.mjs",
+        "vite-build": "tsc && vite build",
+        "build": "node tasks.cjs",
+        "preview": "vite preview"
+    },
+    "dependencies": {},
+    "devDependencies": {
+        "@iobroker/adapter-react-v5": "^8.0.13",
+        "@iobroker/json-config": "^8.0.6",
+        "@iobroker/types": "^7.0.7",
+        "@module-federation/runtime": "^0.21.4",
+        "@module-federation/vite": "^1.9.0",
+        "@mui/material": "^6.5.0",
+        "@originjs/vite-plugin-federation": "^1.4.1",
+        "@types/node": "^24.10.1",
+        "@types/react": "^18.3.23",
+        "@types/react-dom": "^18.3.5",
+        "@vitejs/plugin-react": "^5.1.1",
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1",
+        "vite": "7.2.2",
+        "vite-plugin-commonjs": "^0.10.4",
+        "vite-tsconfig-paths": "^5.1.4"
+    },
+    "browserslist": {
+        "production": [
+            ">0.2%",
+            "not dead",
+            "not op_mini all"
+        ],
+        "development": [
+            "last 1 chrome version",
+            "last 1 firefox version",
+            "last 1 safari version"
+        ]
+    }
+}
